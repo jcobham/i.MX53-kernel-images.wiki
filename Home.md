@@ -4,4 +4,4 @@ These pages document Jasons work with the Digi CCW-IMX53 SOM and are meant to su
 
 This Wiki is broken down into 2 sections: outlined steps and How-To's. The outlined step sections are a guide to reproduce a working board. Follow them in the numbered order for best results. The How-To sections are suplimental information such as build guides and external references. These are often found as notes or additions to the outlined step sections.  
 
-Okay, with that in mind, lets move on to [1:]
+Okay, with that in mind, lets move on to [1: Getting Binaries or Building Sources]
