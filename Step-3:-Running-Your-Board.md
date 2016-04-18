@@ -1,7 +1,3 @@
-
-
-
----------------------------------------
 INSERT THE SD CARD AND POWER THE UNIT
 ---------------------------------------
 Stop the boot process, from the barebox console barebox@Digi CCMX53:/ 
