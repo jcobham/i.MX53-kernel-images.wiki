@@ -12,3 +12,7 @@ Often times the question comes up: Should I use binaries or build the source mys
 * GNU/RootFS (Debian Wheezie) - ?
 * Linux Kernel (3.16 Long Term Support) - ?
 
+
+Once the excutables have been obtained, lets now assemble the pieces on a bootable media. 
+
+[[2: Preparing Your SD Card]]
