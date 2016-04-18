@@ -1,5 +1,3 @@
-#Welcome to the i.MX53-kernel-images wiki!
-
 ### Building Barebox
 First, get source for barebox
 
