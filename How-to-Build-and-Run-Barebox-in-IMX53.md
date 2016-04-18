@@ -18,12 +18,7 @@ Apply the patch with git apply. (RH - I couldn't make this work...manually appli
     make imx_v7_defconfig
     make menuconfig
 
-Disable early mmu by unselecting the following:
-General Settings-> Memory Layout -> Enable MMU early
-
-Save the .config file when prompted
-
-Now, we build!
+Disable early mmu by unselecting the following "General Settings-> Memory Layout -> Enable MMU early". Save the .config file when prompted. Now, we build!
    
     make
 
