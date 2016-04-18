@@ -1,5 +1,3 @@
-#Step 1 Get Stuff...
-
 Often times the question comes up: Should I use binaries or build the source myself? The simple answer is this: If you can get away with using the binaries, then start there. If there is something missing from the binary version you have, then consider building.
 
 Binaries To Run a Digi CCMX53:
