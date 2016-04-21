@@ -26,6 +26,4 @@ Linux Kernel (3.16 Long Term Support) You will need a kernel that communicates d
 * GNU/RootFS (Debian Wheezie) - ?
 * Linux Kernel (3.16 Long Term Support) - ?
 
-Once the excutables have been obtained, lets now assemble the pieces on a bootable media. 
-
-[[2: Preparing Your SD Card]]
+Once the excutables have been obtained, lets now assemble the pieces on a bootable media. [[2: Preparing Your SD Card]]
