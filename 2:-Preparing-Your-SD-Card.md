@@ -16,7 +16,8 @@ Now we need to get all our binaries onto the sd card (I don't remember which com
     bs=512 skip=2 seek=2 
 
 
-    sudo mkdir /mnt/sd-boot && sudo mount /dev/sdX1 /mnt/sd-boot (? Do I need to use fuse?)
+    #Does this require fuse?
+    sudo mkdir /mnt/sd-boot && sudo mount /dev/sdX1 /mnt/sd-boot 
     sudo mkdir /mnt/sd-rootfs && sudo mount /dev/sdX2 /mnt/sd-rootfs
 
     cp ~/git/i.MX53-kernel-images/linux-3.18.23.zImage /mnt/boot/zImage
