@@ -12,17 +12,21 @@ There are two Barebox configuration for the IMX53 SOM based on memory size: 1GB 
 
 The sources are available using 
     git clone <git://git.pengutronix.de/git/barebox.git>
-or can be found mirrored in github using a general search. The link in jcobham is not current and shouldn't be used. Build instructions are here [[How To: Build Barebox for IMX53]]
+or can be found mirrored in github using a general search. The link in jcobham is not current, but was working at the time of this writing. Build instructions are here [[How To: Build Barebox for IMX53]]
 
 ### Root Filesystem 
     git clone https://github.com/jcobham/rootfs-images
 
-Your root file system will contain all the programs you want to run. This system uses the GNU/RootFS from Debian (Wheezie, Armv7 Hard Float)- <https://github.com/jcobham/rootfs-images.git>
+Your root file system will contain all the programs you want to run. This system uses the GNU/RootFS from Debian (Wheezie, Armv7 Hard Float)
+
+(Source Code?)
 
 ### Linux Kernel 
     git clone https://github.com/jcobham/i.MX53-kernel-images
 
 Linux Kernel (3.16 Long Term Support) You will need a kernel that communicates directly with the hardware. This kernel includes all the required drivers so no loadable modules are needed (that's why it's a single file). However, we do require a device mapping called a device tree binary. The file is included in the repository as well.
+
+(Source Code?)
 
 **Next Steps...**
 Now that the excutables have been obtained, lets assemble the pieces on a bootable media. [[2: Preparing Your SD Card]]
