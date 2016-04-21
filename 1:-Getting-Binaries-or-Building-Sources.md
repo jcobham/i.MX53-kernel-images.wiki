@@ -24,4 +24,5 @@ Your root file system will contain all the programs you want to run. This system
 
 Linux Kernel (3.16 Long Term Support) You will need a kernel that communicates directly with the hardware. This kernel includes all the required drivers so no loadable modules are needed (that's why it's a single file). However, we do require a device mapping called a device tree binary. The file is included in the repository as well.
 
-Once the excutables have been obtained, lets now assemble the pieces on a bootable media. [[2: Preparing Your SD Card]]
+**Next Steps...**
+Now that the excutables have been obtained, lets assemble the pieces on a bootable media. [[2: Preparing Your SD Card]]
