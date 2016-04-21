@@ -14,8 +14,6 @@ Now we need to get all our binaries onto the sd card (I don't remember which com
 
     dd if=~/git/barebox-images/barebox-imx53-ccxmx53_512mb.img of=/dev/sdx \
     bs=512 skip=2 seek=2 
-
-
     #Does this require fuse?
     sudo mkdir /mnt/sd-boot && sudo mount /dev/sdX1 /mnt/sd-boot 
     sudo mkdir /mnt/sd-rootfs && sudo mount /dev/sdX2 /mnt/sd-rootfs
