@@ -12,7 +12,7 @@ There are two Barebox configuration for the IMX53 SOM based on memory size: 1GB 
 
 The sources are available using 
     git clone <git://git.pengutronix.de/git/barebox.git>
-or can be found linked to a number of sources. The link in jcobham is not current and shouldn't be used. Build instructions are here [[How To: Build Barebox for IMX53]]
+or can be found mirrored in github using a general search. The link in jcobham is not current and shouldn't be used. Build instructions are here [[How To: Build Barebox for IMX53]]
 
 ### Root Filesystem 
     git clone https://github.com/jcobham/rootfs-images
