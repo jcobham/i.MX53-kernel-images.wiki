@@ -12,7 +12,8 @@ Now commit your partition changes and exit. You are done formatting your disk.
 
 Now we need to get all our binaries onto the sd card. 
 
-    dd if=~/git/barebox-images/barebox-imx53-ccxmx53_512mb.img of=/dev/sdx bs=512 skip=2 seek=2 
+    dd if=~/git/barebox-images/barebox-imx53-ccxmx53_512mb.img of=/dev/sdx \
+    bs=512 skip=2 seek=2 
 
 
     mkdir /mnt/sd-boot && mount /dev/sdX1 /mnt/sd-boot (? Do I need to use fuse?)
