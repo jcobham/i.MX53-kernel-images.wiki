@@ -2,16 +2,19 @@ Often times the question comes up: Should I use binaries or build the source mys
 
 ###Binaries To Run a Digi CCMX53:
 >
-* Barebox (2015.11) - <https://github.com/jcobham/barebox-images.git>
-* GNU/RootFS (Debian Wheezie, Armv7 Hard Float)- <https://github.com/jcobham/rootfs-images.git>
-* Linux Kernel (3.16 Long Term Support) - <https://github.com/jcobham/i.MX53-kernel-images.git>
+Barebox (2015.11) - There are two configuration for the IMX53 SOM based on memory size: 1GB and 512MB. The development board typically came with 512MB. 
+* 512Mb: <https://github.com/jcobham/barebox-images/blob/master/barebox-imx53-ccxmx53_512mb.img>
+* 1Gb: <https://github.com/jcobham/barebox-images/blob/master/barebox-imx53-ccxmx53_1gib.img>
+
+Your root file system will contain all the programs you want to run. This system uses the GNU/RootFS from Debian (Wheezie, Armv7 Hard Float)- <https://github.com/jcobham/rootfs-images.git>
+
+Linux Kernel (3.16 Long Term Support) You will need a kernel that communicates directly with the hardware. This kernel includes all the required drivers so no loadable modules are needed (that's why it's a single file). However, we do require a device mapping called a device tree binary. The file is included in the repository as well  - <https://github.com/jcobham/i.MX53-kernel-images/blob/master/linux-3.18.23.zImage>
 
 ###Source for those so inclined:
 >
 * Barebox - <git://git.pengutronix.de/git/barebox.git>
 * GNU/RootFS (Debian Wheezie) - ?
 * Linux Kernel (3.16 Long Term Support) - ?
-
 
 Once the excutables have been obtained, lets now assemble the pieces on a bootable media. 
 
