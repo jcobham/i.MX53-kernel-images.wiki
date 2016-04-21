@@ -4,11 +4,11 @@ First, get source for barebox
     mkdir barebox && cd barebox
     git clone git://git.pengutronix.de/git/barebox.git .
 
-Download patchfile and "extract" from html email. (RH - git am?)
+Download patchfile and "extract" from html email. Basically you need to copy the "patch info between the two ---- marks" it into a file named barebox.patch. (Ya, I know it's budget. Jason sez hez gettin too it!)
 
     http://lists.infradead.org/pipermail/barebox/2016-April/026782.html
 
-Apply the patch with git apply. (RH - I couldn't make this work...manually applied patch. It's small. not too bad)
+Apply the patch with git apply. (RH - I couldn't make this work so I manually applied patch. It's small. not too bad)
 
     export ARCH=arm
     export CROSS_COMPILE=/usr/bin/arm-none-eabi- #or destination of your cross compiler
