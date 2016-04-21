@@ -10,14 +10,14 @@ Delete everything and create a new partition table.
 
 Now commit your partition changes and exit. You are done formatting your disk.  
 
-Now we need to get all our binaries onto the sd card. 
+Now we need to get all our binaries onto the sd card (I don't remember which commands required sudo). 
 
     dd if=~/git/barebox-images/barebox-imx53-ccxmx53_512mb.img of=/dev/sdx \
     bs=512 skip=2 seek=2 
 
 
-    mkdir /mnt/sd-boot && mount /dev/sdX1 /mnt/sd-boot (? Do I need to use fuse?)
-    mkdir /mnt/sd-rootfs && mount /dev/sdX2 /mnt/sd-rootfs
+    sudo mkdir /mnt/sd-boot && sudo mount /dev/sdX1 /mnt/sd-boot (? Do I need to use fuse?)
+    sudo mkdir /mnt/sd-rootfs && sudo mount /dev/sdX2 /mnt/sd-rootfs
 
     cp ~/git/i.MX53-kernel-images/linux-3.18.23.zImage /mnt/boot/zImage
     cp ~/git/i.MX53-kernel-images/imx53-ccwmx53.dtb /mnt/boot
@@ -26,8 +26,8 @@ Now we need to get all our binaries onto the sd card.
 
 Okay, you're on the home strech. unmount your directories and stick the sd card into your board!
 
-    umount /dev/sdx1
-    umount /dev/sdx2
+    sudo umount /dev/sdx1
+    sudo umount /dev/sdx2
 
-
+[[3: Running Your Board]]
 
