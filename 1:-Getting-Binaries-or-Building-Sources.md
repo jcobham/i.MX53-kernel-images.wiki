@@ -4,7 +4,7 @@ For this project, just create a directory called git and cd into it. Then run gi
 ###Binaries To Run a Digi CCMX53:
 
 ### Barebox (2015.11) 
-<https://github.com/jcobham/barebox-images>
+    git clone https://github.com/jcobham/barebox-images
 
 There are two Barebox configuration for the IMX53 SOM based on memory size: 1GB and 512MB. The development board typically came with 512MB. 
 * 512Mb: barebox-imx53-ccxmx53_512mb.img
@@ -15,12 +15,12 @@ The sources are available using
 or can be found linked to a number of sources. The link in jcobham is not current and shouldn't be used. Build instructions are here [[How To: Build Barebox for IMX53]]
 
 ### Root Filesystem 
-<https://github.com/jcobham/rootfs-images>
+    git clone https://github.com/jcobham/rootfs-images
 
 Your root file system will contain all the programs you want to run. This system uses the GNU/RootFS from Debian (Wheezie, Armv7 Hard Float)- <https://github.com/jcobham/rootfs-images.git>
 
 ### Linux Kernel 
-<https://github.com/jcobham/i.MX53-kernel-images>
+    git clone https://github.com/jcobham/i.MX53-kernel-images
 
 Linux Kernel (3.16 Long Term Support) You will need a kernel that communicates directly with the hardware. This kernel includes all the required drivers so no loadable modules are needed (that's why it's a single file). However, we do require a device mapping called a device tree binary. The file is included in the repository as well.
 
